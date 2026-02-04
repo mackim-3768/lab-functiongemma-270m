@@ -1,0 +1,19 @@
+.DS_Store
+*.iml
+
+# Gradle
+.gradle/
+build/
+
+# Android
+local.properties
+app/build/
+app/release/
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ/Android Studio
+.idea/
